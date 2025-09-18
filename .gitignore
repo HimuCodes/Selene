@@ -1,0 +1,62 @@
+# Rust build artifacts
+/target/
+**/*.rs.bk
+
+# Release / dist outputs
+/dist/
+
+# Cargo local config (keep Cargo.lock for binaries; remove next line if you decide to ignore it)
+# /Cargo.lock
+
+# Rust doc output
+/target/doc/
+
+# Coverage & profiling
+coverage/
+*.profraw
+*.profdata
+
+# Logs & temp
+*.log
+*.tmp
+*.temp
+*.bak
+*.old
+
+# Editor & IDE settings
+.idea/
+.vscode/
+*.iml
+
+# Swap / backup files
+*~
+*.swp
+*.swo
+
+# OS generated files
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Icon?
+desktop.ini
+
+# Environment / secrets
+.env
+*.env
+
+# Core dumps
+core
+*.core
+*.dmp
+
+# Tags
+TAGS
+tags
+
+# Cargo local cache directory (optional)
+.cargo/
+
+# Rust toolchain override file (optional ignore)
+# rust-toolchain
+# rust-toolchain.toml
+
